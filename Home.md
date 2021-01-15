@@ -1,1 +1,1 @@
-Welcome to the Solar Power Controller (Non_Commercial) wiki!
+Welcome to the Solar Power Controller (Non_Commercial) Documentation Page!
