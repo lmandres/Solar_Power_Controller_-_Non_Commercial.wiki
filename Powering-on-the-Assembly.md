@@ -6,4 +6,4 @@ First off, to test that the assembly is working as a unit, power on the assembly
 
 You can set the time using the ethernet interface by browsing to:
 
-[http://192.168.0.11/?controlOp=1&year=2020&month=1&day=1&hour=18&minute=0&second=0](http://192.168.0.11/?controlOp=1&year=2020&month=1&day=1&hour=18&minute=0&second=0).
+[http://192.168.0.11/?controlOp=1&year=2020&month=1&day=1&hour=18&minute=0&second=0](http://192.168.0.11/?controlOp=1&year=2020&month=1&day=1&hour=18&minute=0&second=0)
